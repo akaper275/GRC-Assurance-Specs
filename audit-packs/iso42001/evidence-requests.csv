@@ -1,0 +1,5 @@
+request_id,requested_artifact,content_prompt,entity,scope,period,source_system,owner,due_date,evidence_id,status
+iso42001-ER-01,AI system inventory,"Models, versions, intended uses, owners, data, suppliers and deployment boundaries",,,,,,,,NOT_REQUESTED
+iso42001-ER-02,Risk and impact assessments,"Method, stakeholder impacts, decisions, treatment and reassessment triggers",,,,,,,,NOT_REQUESTED
+iso42001-ER-03,Lifecycle evidence,"Requirements, evaluations, approvals, monitoring and change records",,,,,,,,NOT_REQUESTED
+iso42001-ER-04,Oversight records,"Escalation paths, human intervention, incidents and corrective actions",,,,,,,,NOT_REQUESTED

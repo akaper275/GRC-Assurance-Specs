@@ -1,0 +1,4 @@
+test_id,test,procedure_prompt,organization_control_id,scope,population_id,sample_ids,evidence_ids,actual_result,conclusion,reviewer
+nist-TP-01,Parameter resolution,Check organization-defined parameters are explicit and approved.,,,,,,,NOT_TESTED,
+nist-TP-02,Assessment alignment,Trace selected objectives to examine/interview/test procedures and sufficient evidence.,,,,,,,NOT_TESTED,
+nist-TP-03,Machine-readable compatibility,Validate catalog/profile content against its declared OSCAL model version.,,,,,,,NOT_TESTED,

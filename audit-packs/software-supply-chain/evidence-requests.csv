@@ -1,0 +1,5 @@
+request_id,requested_artifact,content_prompt,entity,scope,period,source_system,owner,due_date,evidence_id,status
+software-supply-chain-ER-01,Change/release population,"Commits, pull requests, deployments, approvals and failed jobs",,,,,,,,NOT_REQUESTED
+software-supply-chain-ER-02,Build configuration,"Runner identities, permissions, dependencies, signing and isolation",,,,,,,,NOT_REQUESTED
+software-supply-chain-ER-03,Artifact/provenance records,"Digests, builders, inputs, output identity and verification results",,,,,,,,NOT_REQUESTED
+software-supply-chain-ER-04,Vulnerability workflow,"Discovery, prioritization, exceptions, remediation and retest",,,,,,,,NOT_REQUESTED

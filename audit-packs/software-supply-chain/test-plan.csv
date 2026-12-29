@@ -1,0 +1,4 @@
+test_id,test,procedure_prompt,organization_control_id,scope,population_id,sample_ids,evidence_ids,actual_result,conclusion,reviewer
+software-supply-chain-TP-01,Release reconciliation,Match deployed artifact identities to approved source changes and build records.,,,,,,,NOT_TESTED,
+software-supply-chain-TP-02,Provenance verification,"Verify the attestation subject and trust policy, not merely the presence of a signed file.",,,,,,,NOT_TESTED,
+software-supply-chain-TP-03,Exception testing,"Examine emergency changes, bypass permissions, failed gates and stale dependencies.",,,,,,,NOT_TESTED,

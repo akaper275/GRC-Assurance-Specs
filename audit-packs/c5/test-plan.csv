@@ -1,0 +1,4 @@
+test_id,test,procedure_prompt,organization_control_id,scope,population_id,sample_ids,evidence_ids,actual_result,conclusion,reviewer
+c5-TP-01,Population reconciliation,"Reconcile the selected criterion population to the source version, including sharpening replacements.",,,,,,,NOT_TESTED,
+c5-TP-02,Shared responsibility,Trace selected customer/provider responsibilities to actual contractual and technical evidence.,,,,,,,NOT_TESTED,
+c5-TP-03,Recovery evidence,"Compare exercise scope, dependencies, results and follow-up to the service commitments.",,,,,,,NOT_TESTED,

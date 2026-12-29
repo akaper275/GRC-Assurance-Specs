@@ -1,0 +1,5 @@
+request_id,requested_artifact,content_prompt,entity,scope,period,source_system,owner,due_date,evidence_id,status
+iso27001-ER-01,ISMS scope,"Documented boundaries, dependencies and rationale",,,,,,,,NOT_REQUESTED
+iso27001-ER-02,Risk and treatment records,"Assessment criteria, ownership, decisions and residual-risk acceptance",,,,,,,,NOT_REQUESTED
+iso27001-ER-03,Statement of Applicability,"Selected controls, justification, implementation status and traceable decisions",,,,,,,,NOT_REQUESTED
+iso27001-ER-04,Management-system records,"Objectives, competence, measurement, internal audits, reviews and corrective actions",,,,,,,,NOT_REQUESTED

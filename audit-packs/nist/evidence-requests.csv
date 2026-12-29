@@ -1,0 +1,5 @@
+request_id,requested_artifact,content_prompt,entity,scope,period,source_system,owner,due_date,evidence_id,status
+nist-ER-01,Profile and tailoring,"Selected outcomes, baseline, assumptions, exclusions and approvals",,,,,,,,NOT_REQUESTED
+nist-ER-02,System/control plan,"Implementation statements, owners, parameters and dependencies",,,,,,,,NOT_REQUESTED
+nist-ER-03,Assessment plan,"Objectives, methods, depth, coverage and selection rationale",,,,,,,,NOT_REQUESTED
+nist-ER-04,Findings register,"Affected objectives, evidence, risk, remediation and retest",,,,,,,,NOT_REQUESTED

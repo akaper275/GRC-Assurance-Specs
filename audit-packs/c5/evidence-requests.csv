@@ -1,0 +1,5 @@
+request_id,requested_artifact,content_prompt,entity,scope,period,source_system,owner,due_date,evidence_id,status
+c5-ER-01,Service and responsibility map,"Provider, customer and subcontractor responsibilities with boundaries",,,,,,,,NOT_REQUESTED
+c5-ER-02,Criterion inventory,"Basic, sharpening and complementary requirements with replacement relationships",,,,,,,,NOT_REQUESTED
+c5-ER-03,Cloud operating populations,"Configuration changes, access actions, incidents and recovery exercises",,,,,,,,NOT_REQUESTED
+c5-ER-04,Report basis,"Period, dependencies, general conditions and exceptions",,,,,,,,NOT_REQUESTED

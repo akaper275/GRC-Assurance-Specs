@@ -1,0 +1,5 @@
+request_id,requested_artifact,content_prompt,entity,scope,period,source_system,owner,due_date,evidence_id,status
+hipaa-ER-01,Data-flow register,"Systems, parties, purposes, locations and access paths",,,,,,,,NOT_REQUESTED
+hipaa-ER-02,Risk analysis,"Method, threats, vulnerabilities, safeguards, residual risk and treatment decisions",,,,,,,,NOT_REQUESTED
+hipaa-ER-03,Agreement inventory,"Executed agreements, applicable services, subcontractor flow-down and responsible parties",,,,,,,,NOT_REQUESTED
+hipaa-ER-04,Incident case files,"Discovery chronology, assessment, decisions, notices and supporting evidence",,,,,,,,NOT_REQUESTED

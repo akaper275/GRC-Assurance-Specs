@@ -1,0 +1,173 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/compliance-atlas/source.schema.json",
+  "title": "Compliance Atlas source record",
+  "type": "object",
+  "required": [
+    "id",
+    "queue_ids",
+    "priority",
+    "family",
+    "publisher",
+    "title",
+    "document_identifier",
+    "edition",
+    "language",
+    "classification",
+    "publication_status",
+    "canonical_url",
+    "download_url",
+    "redirect_chain",
+    "retrieved_at",
+    "publication_date",
+    "effective_date",
+    "transition_date",
+    "review_date",
+    "jurisdiction",
+    "applicability_assumptions",
+    "path",
+    "controlled_storage",
+    "sha256",
+    "bytes",
+    "mime_type",
+    "page_count",
+    "original_filename",
+    "file_variant",
+    "encryption_drm",
+    "access_route",
+    "rights_holder",
+    "observed_license_terms",
+    "terms_source",
+    "redistribution_status",
+    "repository_storage_established",
+    "internal_use_status",
+    "public_export_established",
+    "relationships",
+    "relationship_sources",
+    "authoritative_language",
+    "completeness_gaps",
+    "conflicting_edition_claims",
+    "extraction",
+    "acquisition_outcome",
+    "review_state",
+    "blocker",
+    "next_action",
+    "candidate_native_domains",
+    "candidate_frameworks",
+    "researcher",
+    "supporting_citations",
+    "activities",
+    "technologies",
+    "jurisdictions",
+    "collection"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^SRC-"
+    },
+    "queue_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^DOC-[0-9]{3}$"
+      }
+    },
+    "priority": {
+      "enum": [
+        "P0",
+        "P1",
+        "P2"
+      ]
+    },
+    "classification": {
+      "enum": [
+        "standard",
+        "legal",
+        "guidance",
+        "template",
+        "schema",
+        "secondary-crosswalk"
+      ]
+    },
+    "acquisition_outcome": {
+      "enum": [
+        "ACQUIRED",
+        "ALREADY_PRESENT",
+        "OFFICIAL_LINK_ONLY",
+        "ACCOUNT_REQUIRED",
+        "PURCHASE_REQUIRED",
+        "RIGHTS_UNRESOLVED",
+        "NOT_FOUND_AFTER_SEARCH",
+        "SUPERSEDED_REFERENCE",
+        "NOT_APPLICABLE_WITH_RATIONALE"
+      ]
+    },
+    "review_state": {
+      "enum": [
+        "UNREVIEWED",
+        "IDENTITY_CHECKED",
+        "INVENTORY_REVIEWED",
+        "MAPPING_REVIEWED"
+      ]
+    },
+    "sha256": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "bytes": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1
+    },
+    "path": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "canonical_url": {
+      "type": "string",
+      "pattern": "^https?://"
+    },
+    "public_export_established": {
+      "type": "boolean"
+    },
+    "repository_storage_established": {
+      "type": "boolean"
+    },
+    "activities": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    },
+    "technologies": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    },
+    "jurisdictions": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    },
+    "collection": {
+      "enum": [
+        "reference",
+        "historical-project-context"
+      ]
+    }
+  },
+  "additionalProperties": true
+}

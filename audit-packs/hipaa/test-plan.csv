@@ -1,0 +1,4 @@
+test_id,test,procedure_prompt,organization_control_id,scope,population_id,sample_ids,evidence_ids,actual_result,conclusion,reviewer
+hipaa-TP-01,Risk coverage,Trace a sample of data flows and assets into the risk analysis and treatment plan.,,,,,,,NOT_TESTED,
+hipaa-TP-02,Access lifecycle,Reconcile workforce events to applicable account and entitlement actions.,,,,,,,NOT_TESTED,
+hipaa-TP-03,Incident workflow,Reperform the documented decision path against the applicable source version; identify missing facts and review authority.,,,,,,,NOT_TESTED,

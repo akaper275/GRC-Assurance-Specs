@@ -1,0 +1,5 @@
+request_id,requested_artifact,content_prompt,entity,scope,period,source_system,owner,due_date,evidence_id,status
+supplier-cloud-ER-01,Service inventory,"Product/SKU, regions, data, interfaces and subcontractors",,,,,,,,NOT_REQUESTED
+supplier-cloud-ER-02,Contract and responsibility records,"Security terms, incident duties, service commitments and exit terms",,,,,,,,NOT_REQUESTED
+supplier-cloud-ER-03,Assurance package,"Reports, questionnaires, certificates, exceptions and remediation",,,,,,,,NOT_REQUESTED
+supplier-cloud-ER-04,Integration evidence,"Identity, logging, configuration, monitoring and recovery responsibilities",,,,,,,,NOT_REQUESTED

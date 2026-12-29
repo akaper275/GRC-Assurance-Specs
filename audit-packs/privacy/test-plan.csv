@@ -1,0 +1,4 @@
+test_id,test,procedure_prompt,organization_control_id,scope,population_id,sample_ids,evidence_ids,actual_result,conclusion,reviewer
+privacy-TP-01,Inventory reconciliation,"Compare declared processing to system discovery, contracts and actual flows.",,,,,,,NOT_TESTED,
+privacy-TP-02,Request lifecycle,"Inspect identity verification, routing, scope, timeliness and recorded decisions against applicable obligations.",,,,,,,NOT_TESTED,
+privacy-TP-03,Retention operation,"Trace approved retention rules to implemented jobs, exceptions and deletion evidence.",,,,,,,NOT_TESTED,

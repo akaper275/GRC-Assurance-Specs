@@ -1,0 +1,4 @@
+test_id,test,procedure_prompt,organization_control_id,scope,population_id,sample_ids,evidence_ids,actual_result,conclusion,reviewer
+iso27001-TP-01,Risk-to-control trace,"Follow selected risks through treatment decisions, applicability records and actual control evidence.",,,,,,,NOT_TESTED,
+iso27001-TP-02,Management review,"Inspect inputs, decisions, assigned actions and closure evidence.",,,,,,,NOT_TESTED,
+iso27001-TP-03,Corrective action,"Trace a finding through cause analysis, implementation and verification of effectiveness.",,,,,,,NOT_TESTED,

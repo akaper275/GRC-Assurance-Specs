@@ -1,0 +1,5 @@
+request_id,requested_artifact,content_prompt,entity,scope,period,source_system,owner,due_date,evidence_id,status
+privacy-ER-01,Processing inventory,"Purpose, data, systems, parties, transfers and retention",,,,,,,,NOT_REQUESTED
+privacy-ER-02,Applicability record,"Source version, jurisdiction, role, conditions and reviewer",,,,,,,,NOT_REQUESTED
+privacy-ER-03,Operational workflows,"Rights requests, retention, deletion, incidents and decisions",,,,,,,,NOT_REQUESTED
+privacy-ER-04,Supplier/transfer documentation,"Contracts, instructions, assessments and responsibility boundaries",,,,,,,,NOT_REQUESTED

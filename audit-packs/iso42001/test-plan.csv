@@ -1,0 +1,4 @@
+test_id,test,procedure_prompt,organization_control_id,scope,population_id,sample_ids,evidence_ids,actual_result,conclusion,reviewer
+iso42001-TP-01,Inventory completeness,"Reconcile procurement, code or deployment discovery and business-owner declarations.",,,,,,,NOT_TESTED,
+iso42001-TP-02,Release gate,"Trace a selected system version through required evaluations, approval and monitoring configuration.",,,,,,,NOT_TESTED,
+iso42001-TP-03,Change reassessment,"Check whether material model, data, tool or use-case changes triggered the prescribed reassessment.",,,,,,,NOT_TESTED,

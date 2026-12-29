@@ -1,0 +1,5 @@
+request_id,requested_artifact,content_prompt,entity,scope,period,source_system,owner,due_date,evidence_id,status
+pci-ER-01,Payment data flows,"Capture points, transfers, storage, vendors and disposal",,,,,,,,NOT_REQUESTED
+pci-ER-02,Asset and connection inventory,"In-scope components, administration paths and segmentation boundaries",,,,,,,,NOT_REQUESTED
+pci-ER-03,Responsibility matrix,Provider attestations and responsibility allocations,,,,,,,,NOT_REQUESTED
+pci-ER-04,Validation plan,"Applicable requirements, testing route, assessor and unresolved source access",,,,,,,,NOT_REQUESTED

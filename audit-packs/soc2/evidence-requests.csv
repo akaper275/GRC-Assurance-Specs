@@ -1,0 +1,5 @@
+request_id,requested_artifact,content_prompt,entity,scope,period,source_system,owner,due_date,evidence_id,status
+soc2-ER-01,Service description,"Components, commitments, data flows, dependencies and material period changes",,,,,,,,NOT_REQUESTED
+soc2-ER-02,Control register,"Owners, procedures, selected criteria and uncovered attributes",,,,,,,,NOT_REQUESTED
+soc2-ER-03,Operating populations,"Access events, deployments, incidents and other scoped events with completeness reconciliation",,,,,,,,NOT_REQUESTED
+soc2-ER-04,Third-party assurance,"Relevant reports, periods, exceptions, bridge information and responsibility analysis",,,,,,,,NOT_REQUESTED

@@ -1,0 +1,4 @@
+test_id,test,procedure_prompt,organization_control_id,scope,population_id,sample_ids,evidence_ids,actual_result,conclusion,reviewer
+soc2-TP-01,Description consistency,"Compare narrative boundaries and commitments to contracts, system inventories and actual dependencies.",,,,,,,NOT_TESTED,
+soc2-TP-02,Control operation,"Select a justified sample from a reconciled population; inspect authorization, execution, timeliness and exception handling.",,,,,,,NOT_TESTED,
+soc2-TP-03,Period coverage,Identify gaps between the assessment period and supporting reports or evidence retention.,,,,,,,NOT_TESTED,

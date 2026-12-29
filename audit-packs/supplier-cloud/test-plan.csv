@@ -1,0 +1,4 @@
+test_id,test,procedure_prompt,organization_control_id,scope,population_id,sample_ids,evidence_ids,actual_result,conclusion,reviewer
+supplier-cloud-TP-01,Coverage analysis,Compare supplier evidence scope and period to the actual service and dependency.,,,,,,,NOT_TESTED,
+supplier-cloud-TP-02,Responsibility closure,Identify each uncovered or customer-owned activity and its implementation evidence.,,,,,,,NOT_TESTED,
+supplier-cloud-TP-03,Questionnaire corroboration,Test selected assertions against stronger operating or independent evidence.,,,,,,,NOT_TESTED,

@@ -1,0 +1,4 @@
+test_id,test,procedure_prompt,organization_control_id,scope,population_id,sample_ids,evidence_ids,actual_result,conclusion,reviewer
+pci-TP-01,Scope challenge,"Reconcile diagrams to inventories, routing and actual data-handling observations.",,,,,,,NOT_TESTED,
+pci-TP-02,Segmentation claim,Identify and test permitted and denied paths using the appropriate scoped methodology.,,,,,,,NOT_TESTED,
+pci-TP-03,Supplier dependence,"Check service coverage, period and customer responsibilities in provider evidence.",,,,,,,NOT_TESTED,
